@@ -1,6 +1,6 @@
 {
   "name": "mcp-outremer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "mcpName": "io.github.Hug0x0/mcp-outremer",
   "description": "MCP server for French overseas territories public-data discovery and official source navigation.",
   "type": "module",

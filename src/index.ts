@@ -46,8 +46,7 @@ const CONFIG = {
     "Find official data portals for La Réunion, Mayotte, and New Caledonia.",
     "Explain which national APIs can resolve overseas commune codes."
   ],
-  "dataGouvDefaultQuery": "outre-mer",
-  "localItems": []
+  "dataGouvDefaultQuery": "outre-mer"
 } as const;
 
 interface ToolResult {
@@ -283,19 +282,6 @@ server.tool(
       'Some portals are HTML pages and can change without notice.',
       'For emergencies or administrative decisions, follow the competent official service.',
     ],
-  })
-);
-
-server.tool(
-  `${CONFIG.prefix}_list_reference_items`,
-  'List built-in reference items for this MCP, when available.',
-  {},
-  async () => jsonResult({
-    items: CONFIG.localItems,
-    count: CONFIG.localItems.length,
-    note: CONFIG.localItems.length > 0
-      ? 'These are lightweight reference hints, not a complete authoritative dataset.'
-      : 'No local reference list is bundled yet. Use the source and dataset search tools.',
   })
 );
 
