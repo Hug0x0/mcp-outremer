@@ -5,7 +5,7 @@
   "mcpServers": {
     "outremer": {
       "command": "npx",
-      "args": ["mcp-outremer"]
+      "args": ["-y", "mcp-outremer"]
     }
   }
 }
