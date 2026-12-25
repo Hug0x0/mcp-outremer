@@ -22,6 +22,14 @@ French overseas territories data discovery across national portals and local ope
 
 ## Install
 
+Requires Node.js 20+.
+
+```bash
+claude mcp add outremer -- npx -y mcp-outremer
+```
+
+From source:
+
 ```bash
 npm install
 npm run build
@@ -36,7 +44,7 @@ npm run dev
   "mcpServers": {
     "outremer": {
       "command": "npx",
-      "args": ["mcp-outremer"]
+      "args": ["-y", "mcp-outremer"]
     }
   }
 }
